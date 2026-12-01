@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "archives": {
   "index": {
+   "2026-12-01": {
+    "status": "ok",
+    "checkedAt": "2026-12-01T19:37:40.568Z",
+    "attempts": 1,
+    "detail": "20 tracked series",
+    "symbolSetHash": "458eb5100be8543a"
+   },
    "2026-11-30": {
     "status": "ok",
     "checkedAt": "2026-12-01T04:49:09.670Z",
@@ -2213,6 +2220,13 @@
    }
   },
   "stocks": {
+   "2026-12-01": {
+    "status": "ok",
+    "checkedAt": "2026-12-01T19:37:41.518Z",
+    "attempts": 1,
+    "symbolSetHash": "b2128cbc3b6b045d",
+    "detail": "753 tracked symbols"
+   },
    "2026-11-30": {
     "status": "ok",
     "checkedAt": "2026-12-01T04:49:11.616Z",
