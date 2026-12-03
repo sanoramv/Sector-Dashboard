@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T16:43:37.151Z",
+  "generatedAt": "2026-12-03T17:38:00.753Z",
   "latestMarketDate": "2026-12-03",
   "source": {
     "name": "NSE (National Stock Exchange of India) - official archives, fetched by a scheduled pipeline",
@@ -35,8 +35,8 @@
   ],
   "refresh": {
     "outcome": "complete",
-    "evaluatedAt": "2026-12-03T16:43:37.099Z",
-    "lastCompleteRefreshAt": "2026-12-03T16:43:37.099Z",
+    "evaluatedAt": "2026-12-03T17:38:00.717Z",
+    "lastCompleteRefreshAt": "2026-12-03T17:38:00.717Z",
     "latestDueDate": "2026-12-03",
     "tradingDaysBehind": 0,
     "reasons": []
@@ -47,22 +47,22 @@
       "sessions": 303
     },
     "announcements": {
-      "lastSuccessfulReadAt": "2026-12-03T16:43:35.968Z",
-      "lastAttemptAt": "2026-12-03T16:43:35.968Z",
+      "lastSuccessfulReadAt": "2026-12-03T17:37:59.814Z",
+      "lastAttemptAt": "2026-12-03T17:37:59.814Z",
       "lastAttemptOutcome": "ok",
       "lastAttemptDetail": null,
-      "retainedItems": 3355,
+      "retainedItems": 3358,
       "retentionDays": 30
     },
     "ledger": {
       "status": "anomaly",
       "lastSuccessfulSessionDate": "2026-12-03",
-      "lastAttemptAt": "2026-12-03T16:43:38.401Z",
-      "recoveryRequired": 1,
+      "lastAttemptAt": "2026-12-03T17:38:01.690Z",
+      "recoveryRequired": 0,
       "capturedSessions": 10,
-      "liveReceipts": 9,
+      "liveReceipts": 10,
       "liveLateReceipts": 1,
-      "updatedAt": "2026-12-03T16:43:47.798Z"
+      "updatedAt": "2026-12-03T17:38:08.444Z"
     }
   }
 }
