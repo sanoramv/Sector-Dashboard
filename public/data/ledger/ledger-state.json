@@ -1,13 +1,13 @@
 {
  "kind": "momentum-ledger.state",
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T07:56:49.471Z",
- "lastAttemptAt": "2026-12-12T07:56:40.266Z",
+ "updatedAt": "2026-12-12T08:54:37.953Z",
+ "lastAttemptAt": "2026-12-12T08:54:31.285Z",
  "lastSuccessfulCaptureAt": "2026-12-11T18:26:34.919Z",
  "lastSuccessfulSessionDate": "2026-12-11",
  "runStatus": "anomaly",
  "lastFailure": {
-  "at": "2026-12-12T07:56:48.232Z",
+  "at": "2026-12-12T08:54:37.077Z",
   "date": "2026-11-30",
   "reasons": [
    "R6: A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: GODFRYPHLP: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -381,7 +381,7 @@
     }
    },
    "sourceDataDate": "2026-11-18",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-19T03:30:00.000Z",
    "r6Events": [
     {
@@ -808,7 +808,7 @@
     }
    },
    "sourceDataDate": "2026-11-19",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-20T03:30:00.000Z",
    "r6Events": [
     {
@@ -1228,7 +1228,7 @@
     }
    },
    "sourceDataDate": "2026-11-20",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-23T03:30:00.000Z",
    "r6Events": [
     {
@@ -1656,7 +1656,7 @@
     }
    },
    "sourceDataDate": "2026-11-23",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-24T03:30:00.000Z",
    "r6Events": [
     {
@@ -2084,7 +2084,7 @@
     }
    },
    "sourceDataDate": "2026-11-25",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-26T03:30:00.000Z",
    "r6Events": [
     {
@@ -2504,7 +2504,7 @@
     }
    },
    "sourceDataDate": "2026-11-26",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-27T03:30:00.000Z",
    "r6Events": [
     {
@@ -2924,7 +2924,7 @@
     }
    },
    "sourceDataDate": "2026-11-27",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-11-30T03:30:00.000Z",
    "r6Events": [
     {
@@ -3066,7 +3066,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "d8fba6d546faccbf6e5a3a6affc1f66337cc92547b01bbab1b06f0fdd7419e41",
     "candidatePredictionsSha256": "9116b261876b7c1f501331bdb8785f7200bc5df1359eddbb64a67a6b3ad00016",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: GODFRYPHLP: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -3348,7 +3348,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-11-30",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-01T03:30:00.000Z",
    "r6Events": [
     {
@@ -3485,7 +3485,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "1b13f4b07ad2c863b783bf18d70d6dedc2662374ed2402b34b3a6e040e763062",
     "candidatePredictionsSha256": "493afa90e0411e28bf152770ab1ea02ec777976006e1c07b4fc6c1dc11764b0c",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: GODFRYPHLP: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -3767,7 +3767,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-01",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-02T03:30:00.000Z",
    "r6Events": [
     {
@@ -3904,7 +3904,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "914c16f44928918ef9719296339cc6e0ead8e32c98873ff0041f2822ea861c98",
     "candidatePredictionsSha256": "0f84a48074bc21c25d79e590cb5ec15b0462e1f1ae914cd11c20943bb279e12d",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: GODFRYPHLP: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -4186,7 +4186,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-02",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-03T03:30:00.000Z",
    "r6Events": [
     {
@@ -4313,7 +4313,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "8b76c25382a2ab2ae6c6cca13e2e3804778d09ed1728cfb3bf9ab76a4ac6fc7d",
     "candidatePredictionsSha256": "499350f7d81b374a6342f2bf1ea886363d2b0bc86bee6cfc70ded5fc3476170b",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (6 session(s); stored history from 2025-09-10, now from 2025-09-18): 106 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest e1a2e10bb7b6b074d4545136e0d2bf03d9a904fb47caa922d94c76984375baad). Nothing written.",
@@ -4595,7 +4595,7 @@
     }
    },
    "sourceDataDate": "2026-12-03",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-04T03:30:00.000Z",
    "r6Events": [
     {
@@ -4717,7 +4717,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "3b26a027582af7bb10a6b4f2df529d58dbc7e6b707cb099fcf073334bdc1261a",
     "candidatePredictionsSha256": "9eedb2928f23a05019e1181cb41abefb316562846b2c64f6389add90a4021c9b",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (5 session(s); stored history from 2025-09-11, now from 2025-09-18): 102 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 63166fbcba13ba2805e7cc31b34520d68c091b7329921ae67a9beee2d91a28da). Nothing written.",
@@ -4999,7 +4999,7 @@
     }
    },
    "sourceDataDate": "2026-12-04",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-07T03:30:00.000Z",
    "r6Events": [
     {
@@ -5116,7 +5116,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "be864b50f970ec86038c695d0617f09a89698319bde9a59ce381a01cb1c495e2",
     "candidatePredictionsSha256": "f9c8888951b9da6aafe11a5b4135bfadaf59d6e775274b8a3221af546830d2aa",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (3 session(s); stored history from 2025-09-15, now from 2025-09-18): 108 of 120 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 26bdf777d3cdaa5b1645068ef6e2d91145f5b13f9f5d9bb4409e5905be5966a9). Nothing written.",
@@ -5398,7 +5398,7 @@
     }
    },
    "sourceDataDate": "2026-12-07",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-08T03:30:00.000Z",
    "r6Events": [
     {
@@ -5504,7 +5504,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "0a0f152fcfcec3556296b72d9a734d201fc839b3bb665cbdd731937b871712f9",
     "candidatePredictionsSha256": "42f3eb0be86e3f045dfdeaa0e8afd6fc1575640fe0fa34257601f5b48c67535a",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (3 session(s); stored history from 2025-09-15, now from 2025-09-18): 105 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 0e7ffa502eca61468a237c26a8c519332714b821a9b242d60179e2a85336091b). Nothing written.",
@@ -5786,7 +5786,7 @@
     }
    },
    "sourceDataDate": "2026-12-08",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-09T03:30:00.000Z",
    "r6Events": [
     {
@@ -5892,7 +5892,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "003804acb36d319cb551086de0b608e9ff3e0588acda06548d6322bef564c60e",
     "candidatePredictionsSha256": "f9365bb0b8331fa7c2debf76548c327647b581551534a86fc51e65f0d133cf01",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (2 session(s); stored history from 2025-09-16, now from 2025-09-18): 102 of 115 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest fa1c168e336583c19e78c67de1986e48ef8d329c47f7117f9e56730feec353db). Nothing written.",
@@ -6174,7 +6174,7 @@
     }
    },
    "sourceDataDate": "2026-12-09",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-10T03:30:00.000Z",
    "r6Events": [
     {
@@ -6272,7 +6272,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "9365322077b84cbc8ec96a2551372e1fc630d7b8fde5efc439833f9204f764ae",
     "candidatePredictionsSha256": "502156393a8dc44c71f89b81e355fb9aef1547604547c598be401ee0a465158e",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (1 session(s); stored history from 2025-09-17, now from 2025-09-18): 106 of 124 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 4b9f5a11275be5357df87b1d79000898153768970a72bf99471bfaee2b7df4af). Nothing written.",
@@ -6554,7 +6554,7 @@
     }
    },
    "sourceDataDate": "2026-12-10",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-11T03:30:00.000Z",
    "r6Events": [
     {
@@ -6644,7 +6644,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-12T07:56:48.232Z",
+    "checkedAt": "2026-12-12T08:54:37.077Z",
     "existingPredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
     "candidatePredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
     "detail": "Existing record has an identical prediction digest; nothing written.",
@@ -6925,7 +6925,7 @@
     }
    },
    "sourceDataDate": "2026-12-11",
-   "updatedAt": "2026-12-12T07:56:49.471Z",
+   "updatedAt": "2026-12-12T08:54:37.953Z",
    "earliestCutoffUtc": "2026-12-14T03:30:00.000Z",
    "r6Events": [
     {
@@ -7290,6 +7290,11 @@
  },
  "runs": [
   {
+   "startedAt": "2026-12-12T08:54:31.285Z",
+   "slot": "30 17 * * 1-5",
+   "status": "anomaly"
+  },
+  {
    "startedAt": "2026-12-12T07:56:40.266Z",
    "slot": "0 16 * * 1-5",
    "status": "anomaly"
@@ -7383,17 +7388,12 @@
    "startedAt": "2026-12-08T06:19:58.813Z",
    "slot": "0 19 * * 1-5",
    "status": "anomaly"
-  },
-  {
-   "startedAt": "2026-12-08T05:44:41.145Z",
-   "slot": "30 17 * * 1-5",
-   "status": "anomaly"
   }
  ],
  "metrics": {
   "dailyFileBytes": 513971,
-  "ledgerBytes": 9585329,
-  "publicDataBytes": 36738147,
-  "captureSeconds": 7.967
+  "ledgerBytes": 9585331,
+  "publicDataBytes": 36720729,
+  "captureSeconds": 5.793
  }
 }
