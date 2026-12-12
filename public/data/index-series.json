@@ -4,13 +4,6 @@
     "nseIndexName": "Nifty 500",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 23534.15,
-        "high": 23538.9,
-        "low": 23434.45,
-        "close": 23518.9
-      },
-      {
         "date": "2025-09-19",
         "open": 23530.6,
         "high": 23541.3,
@@ -2130,13 +2123,6 @@
     "slug": "auto",
     "nseIndexName": "Nifty Auto",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 27388.7,
-        "high": 27418,
-        "low": 27179.45,
-        "close": 27329.35
-      },
       {
         "date": "2025-09-19",
         "open": 27319.45,
@@ -4258,13 +4244,6 @@
     "nseIndexName": "Nifty Bank",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 55797.1,
-        "high": 55835.25,
-        "low": 55490.9,
-        "close": 55727.45
-      },
-      {
         "date": "2025-09-19",
         "open": 55647.95,
         "high": 55688.75,
@@ -6384,13 +6363,6 @@
     "slug": "financial-services",
     "nseIndexName": "Nifty Financial Services",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 26685.9,
-        "high": 26723.95,
-        "low": 26588.5,
-        "close": 26698.65
-      },
       {
         "date": "2025-09-19",
         "open": 26646.15,
@@ -8512,13 +8484,6 @@
     "nseIndexName": "Nifty FMCG",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 56448.85,
-        "high": 56643.45,
-        "low": 56293.1,
-        "close": 56522.35
-      },
-      {
         "date": "2025-09-19",
         "open": 56594.55,
         "high": 56640.7,
@@ -10638,13 +10603,6 @@
     "slug": "healthcare",
     "nseIndexName": "Nifty Healthcare Index",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 14693.7,
-        "high": 14864.75,
-        "low": 14653.75,
-        "close": 14855.15
-      },
       {
         "date": "2025-09-19",
         "open": 14884.95,
@@ -12766,13 +12724,6 @@
     "nseIndexName": "Nifty IT",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 36801.5,
-        "high": 37064.95,
-        "low": 36631.05,
-        "close": 36750.25
-      },
-      {
         "date": "2025-09-19",
         "open": 36765.5,
         "high": 36821.2,
@@ -14892,13 +14843,6 @@
     "slug": "metal",
     "nseIndexName": "Nifty Metal",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 9932,
-        "high": 9959.65,
-        "low": 9868.35,
-        "close": 9955.15
-      },
       {
         "date": "2025-09-19",
         "open": 9997.2,
@@ -17020,13 +16964,6 @@
     "nseIndexName": "Nifty Oil & Gas",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 11327.45,
-        "high": 11335.25,
-        "low": 11242.7,
-        "close": 11286.45
-      },
-      {
         "date": "2025-09-19",
         "open": 11299.05,
         "high": 11369.9,
@@ -19146,13 +19083,6 @@
     "slug": "pharma",
     "nseIndexName": "Nifty Pharma",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 22321.9,
-        "high": 22596.9,
-        "low": 22261.2,
-        "close": 22574.35
-      },
       {
         "date": "2025-09-19",
         "open": 22636.2,
@@ -21274,13 +21204,6 @@
     "nseIndexName": "Nifty Realty",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 920.85,
-        "high": 928.35,
-        "low": 915.65,
-        "close": 918.45
-      },
-      {
         "date": "2025-09-19",
         "open": 919.95,
         "high": 927.65,
@@ -23400,13 +23323,6 @@
     "slug": "psu-bank",
     "nseIndexName": "Nifty PSU Bank",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 7338.3,
-        "high": 7384.45,
-        "low": 7271.5,
-        "close": 7304
-      },
       {
         "date": "2025-09-19",
         "open": 7309.9,
@@ -25528,13 +25444,6 @@
     "nseIndexName": "Nifty Private Bank",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 27157.15,
-        "high": 27174.1,
-        "low": 27037.45,
-        "close": 27148
-      },
-      {
         "date": "2025-09-19",
         "open": 27114.15,
         "high": 27126.8,
@@ -27655,13 +27564,6 @@
     "nseIndexName": "Nifty Consumer Durables",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 39696.1,
-        "high": 39721.85,
-        "low": 39485.75,
-        "close": 39600.85
-      },
-      {
         "date": "2025-09-19",
         "open": 39590.8,
         "high": 39647.9,
@@ -29781,13 +29683,6 @@
     "slug": "media",
     "nseIndexName": "Nifty Media",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 1641.15,
-        "high": 1643.8,
-        "low": 1625.3,
-        "close": 1627.65
-      },
       {
         "date": "2025-09-19",
         "open": 1631.1,
@@ -33798,13 +33693,6 @@
     "nseIndexName": "Nifty Midcap 150",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 21899.45,
-        "high": 21914.4,
-        "low": 21783.95,
-        "close": 21898.8
-      },
-      {
         "date": "2025-09-19",
         "open": 21920.55,
         "high": 21955.15,
@@ -35924,13 +35812,6 @@
     "slug": "smallcap250",
     "nseIndexName": "Nifty Smallcap 250",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 17528.65,
-        "high": 17532,
-        "low": 17428.3,
-        "close": 17481.65
-      },
       {
         "date": "2025-09-19",
         "open": 17501.3,
@@ -38052,13 +37933,6 @@
     "nseIndexName": "Nifty Microcap 250",
     "bars": [
       {
-        "date": "2025-09-18",
-        "open": 24328.1,
-        "high": 24336.95,
-        "low": 24120,
-        "close": 24173.2
-      },
-      {
         "date": "2025-09-19",
         "open": 24201.55,
         "high": 24291.6,
@@ -40178,13 +40052,6 @@
     "slug": "nifty50",
     "nseIndexName": "Nifty 50",
     "bars": [
-      {
-        "date": "2025-09-18",
-        "open": 25441.05,
-        "high": 25448.95,
-        "low": 25329.75,
-        "close": 25423.6
-      },
       {
         "date": "2025-09-19",
         "open": 25410.2,
