@@ -1,13 +1,13 @@
 {
  "kind": "momentum-ledger.state",
  "schemaVersion": 1,
- "updatedAt": "2026-12-17T08:39:51.393Z",
- "lastAttemptAt": "2026-12-17T08:39:41.913Z",
- "lastSuccessfulCaptureAt": "2026-12-16T13:37:24.893Z",
- "lastSuccessfulSessionDate": "2026-12-16",
+ "updatedAt": "2026-12-17T19:10:30.501Z",
+ "lastAttemptAt": "2026-12-17T19:10:23.692Z",
+ "lastSuccessfulCaptureAt": "2026-12-17T19:10:29.641Z",
+ "lastSuccessfulSessionDate": "2026-12-17",
  "runStatus": "anomaly",
  "lastFailure": {
-  "at": "2026-12-17T08:39:50.180Z",
+  "at": "2026-12-17T19:10:29.641Z",
   "date": "2026-12-04",
   "reasons": [
    "R6: A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -18,7 +18,9 @@
    "Unresolved anomaly on 2026-11-18, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-04, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-15: the immutable record was left untouched; see dates.<date>.r6Events in ledger-state.json"
   ]
  },
- "recoveryRequired": [],
+ "recoveryRequired": [
+  "2026-12-17"
+ ],
  "ruleVersion": "mv1-8ecef864",
  "enabledVersion": "mv1-8ecef864",
  "enabledFrom": "2026-11-18",
@@ -383,7 +385,7 @@
     }
    },
    "sourceDataDate": "2026-11-18",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-19T03:30:00.000Z",
    "r6Events": [
     {
@@ -810,7 +812,7 @@
     }
    },
    "sourceDataDate": "2026-11-19",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-20T03:30:00.000Z",
    "r6Events": [
     {
@@ -1230,7 +1232,7 @@
     }
    },
    "sourceDataDate": "2026-11-20",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-23T03:30:00.000Z",
    "r6Events": [
     {
@@ -1658,7 +1660,7 @@
     }
    },
    "sourceDataDate": "2026-11-23",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-24T03:30:00.000Z",
    "r6Events": [
     {
@@ -2086,7 +2088,7 @@
     }
    },
    "sourceDataDate": "2026-11-25",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-26T03:30:00.000Z",
    "r6Events": [
     {
@@ -2506,7 +2508,7 @@
     }
    },
    "sourceDataDate": "2026-11-26",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-27T03:30:00.000Z",
    "r6Events": [
     {
@@ -2926,7 +2928,7 @@
     }
    },
    "sourceDataDate": "2026-11-27",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-11-30T03:30:00.000Z",
    "r6Events": [
     {
@@ -3350,7 +3352,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-11-30",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-01T03:30:00.000Z",
    "r6Events": [
     {
@@ -3776,7 +3778,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-01",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-02T03:30:00.000Z",
    "r6Events": [
     {
@@ -4209,7 +4211,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-02",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-03T03:30:00.000Z",
    "r6Events": [
     {
@@ -4632,7 +4634,7 @@
     }
    },
    "sourceDataDate": "2026-12-03",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-04T03:30:00.000Z",
    "r6Events": [
     {
@@ -4780,9 +4782,9 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "3b26a027582af7bb10a6b4f2df529d58dbc7e6b707cb099fcf073334bdc1261a",
-    "candidatePredictionsSha256": "297eb0009fad0dfce428090e09d5c7c8a70cfb67a485e2a46879becff4f93a40",
+    "candidatePredictionsSha256": "8941f3cc9da58887b50f634470ae947731411dcec074936d2c05212bde1cc8ec",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
     "universe": {
      "stored": [
@@ -5062,7 +5064,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-04",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-07T03:30:00.000Z",
    "r6Events": [
     {
@@ -5125,6 +5127,13 @@
      "status": "anomaly",
      "existingPredictionsSha256": "3b26a027582af7bb10a6b4f2df529d58dbc7e6b707cb099fcf073334bdc1261a",
      "candidatePredictionsSha256": "297eb0009fad0dfce428090e09d5c7c8a70cfb67a485e2a46879becff4f93a40",
+     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "anomaly",
+     "existingPredictionsSha256": "3b26a027582af7bb10a6b4f2df529d58dbc7e6b707cb099fcf073334bdc1261a",
+     "candidatePredictionsSha256": "8941f3cc9da58887b50f634470ae947731411dcec074936d2c05212bde1cc8ec",
      "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
     }
    ]
@@ -5202,10 +5211,10 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "be864b50f970ec86038c695d0617f09a89698319bde9a59ce381a01cb1c495e2",
-    "candidatePredictionsSha256": "9537c9637146b5fdd0671aab05d0492181baa2f08f0789f6a4550e608a5073ae",
-    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (6 session(s); stored history from 2025-09-15, now from 2025-09-23): 108 of 120 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 26bdf777d3cdaa5b1645068ef6e2d91145f5b13f9f5d9bb4409e5905be5966a9). Nothing written.",
+    "candidatePredictionsSha256": "4a091c4f05c8e97f563f6b37d6e5684088b163d99b57ca5a76f9a0acfd3b5af3",
+    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (7 session(s); stored history from 2025-09-15, now from 2025-09-24): 108 of 120 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 26bdf777d3cdaa5b1645068ef6e2d91145f5b13f9f5d9bb4409e5905be5966a9). Nothing written.",
     "reasonCode": "retention-window-only",
     "universe": {
      "stored": [
@@ -5484,7 +5493,7 @@
     }
    },
    "sourceDataDate": "2026-12-07",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-08T03:30:00.000Z",
    "r6Events": [
     {
@@ -5541,6 +5550,14 @@
      "existingPredictionsSha256": "be864b50f970ec86038c695d0617f09a89698319bde9a59ce381a01cb1c495e2",
      "candidatePredictionsSha256": "9537c9637146b5fdd0671aab05d0492181baa2f08f0789f6a4550e608a5073ae",
      "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (6 session(s); stored history from 2025-09-15, now from 2025-09-23): 108 of 120 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 26bdf777d3cdaa5b1645068ef6e2d91145f5b13f9f5d9bb4409e5905be5966a9). Nothing written."
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "existing",
+     "reasonCode": "retention-window-only",
+     "existingPredictionsSha256": "be864b50f970ec86038c695d0617f09a89698319bde9a59ce381a01cb1c495e2",
+     "candidatePredictionsSha256": "4a091c4f05c8e97f563f6b37d6e5684088b163d99b57ca5a76f9a0acfd3b5af3",
+     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (7 session(s); stored history from 2025-09-15, now from 2025-09-24): 108 of 120 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 26bdf777d3cdaa5b1645068ef6e2d91145f5b13f9f5d9bb4409e5905be5966a9). Nothing written."
     }
    ]
   },
@@ -5616,9 +5633,9 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "0a0f152fcfcec3556296b72d9a734d201fc839b3bb665cbdd731937b871712f9",
-    "candidatePredictionsSha256": "392eec79fcf009bb77e10f23d897aa2a9f87a4c158ae3cae984f3fb5ee98c458",
+    "candidatePredictionsSha256": "df3e038176b0df4a97416bc87c830082122bf329285fa4b100dbdf7acfde252d",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)",
     "universe": {
      "stored": [
@@ -5898,7 +5915,7 @@
     "firstAnomalyAt": "2026-12-15T11:34:50.508Z"
    },
    "sourceDataDate": "2026-12-08",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-09T03:30:00.000Z",
    "r6Events": [
     {
@@ -5952,6 +5969,13 @@
      "status": "anomaly",
      "existingPredictionsSha256": "0a0f152fcfcec3556296b72d9a734d201fc839b3bb665cbdd731937b871712f9",
      "candidatePredictionsSha256": "392eec79fcf009bb77e10f23d897aa2a9f87a4c158ae3cae984f3fb5ee98c458",
+     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)"
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "anomaly",
+     "existingPredictionsSha256": "0a0f152fcfcec3556296b72d9a734d201fc839b3bb665cbdd731937b871712f9",
+     "candidatePredictionsSha256": "df3e038176b0df4a97416bc87c830082122bf329285fa4b100dbdf7acfde252d",
      "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)"
     }
    ]
@@ -6028,9 +6052,9 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "003804acb36d319cb551086de0b608e9ff3e0588acda06548d6322bef564c60e",
-    "candidatePredictionsSha256": "e75830e99fac60f19a116c0eebc9d3ea575aa3c2a708e52b8a10e01aad1cab88",
+    "candidatePredictionsSha256": "dfd87aca17ff2805fa5cde21a441e1552bff22167c1c67405e7a10cb3be4b7d7",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
     "universe": {
      "stored": [
@@ -6310,7 +6334,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-09",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-10T03:30:00.000Z",
    "r6Events": [
     {
@@ -6357,6 +6381,13 @@
      "status": "anomaly",
      "existingPredictionsSha256": "003804acb36d319cb551086de0b608e9ff3e0588acda06548d6322bef564c60e",
      "candidatePredictionsSha256": "e75830e99fac60f19a116c0eebc9d3ea575aa3c2a708e52b8a10e01aad1cab88",
+     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "anomaly",
+     "existingPredictionsSha256": "003804acb36d319cb551086de0b608e9ff3e0588acda06548d6322bef564c60e",
+     "candidatePredictionsSha256": "dfd87aca17ff2805fa5cde21a441e1552bff22167c1c67405e7a10cb3be4b7d7",
      "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
     }
    ]
@@ -6433,9 +6464,9 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "9365322077b84cbc8ec96a2551372e1fc630d7b8fde5efc439833f9204f764ae",
-    "candidatePredictionsSha256": "4b24740fe2bf9d87bda1c660220881ffdcfc3822085e60f0ec1058a5b7eb3cc9",
+    "candidatePredictionsSha256": "624efa3d3f8ca69834749bdc7af3ee4743cfa98cb4d3698014baecfed9f3783e",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)",
     "universe": {
      "stored": [
@@ -6715,7 +6746,7 @@
     "firstAnomalyAt": "2026-12-15T11:34:50.508Z"
    },
    "sourceDataDate": "2026-12-10",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-11T03:30:00.000Z",
    "r6Events": [
     {
@@ -6753,6 +6784,13 @@
      "status": "anomaly",
      "existingPredictionsSha256": "9365322077b84cbc8ec96a2551372e1fc630d7b8fde5efc439833f9204f764ae",
      "candidatePredictionsSha256": "4b24740fe2bf9d87bda1c660220881ffdcfc3822085e60f0ec1058a5b7eb3cc9",
+     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)"
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "anomaly",
+     "existingPredictionsSha256": "9365322077b84cbc8ec96a2551372e1fc630d7b8fde5efc439833f9204f764ae",
+     "candidatePredictionsSha256": "624efa3d3f8ca69834749bdc7af3ee4743cfa98cb4d3698014baecfed9f3783e",
      "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)"
     }
    ]
@@ -6827,10 +6865,10 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
-    "candidatePredictionsSha256": "58f5d055f94f5fb266a8a4e1a78a349db23ac925b7a1938d0c0c7f2ef4a8bb7f",
-    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (3 session(s); stored history from 2025-09-18, now from 2025-09-23): 113 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 92b49c801699cd10345731ed774b00f7efb1535ecd541d0a7f6ad7c1afe423a5). Nothing written.",
+    "candidatePredictionsSha256": "aa7199830402d04bc279637789d574f2cbdf1cc244b480d525ce6ac285c0416d",
+    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (4 session(s); stored history from 2025-09-18, now from 2025-09-24): 113 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 92b49c801699cd10345731ed774b00f7efb1535ecd541d0a7f6ad7c1afe423a5). Nothing written.",
     "reasonCode": "retention-window-only",
     "universe": {
      "stored": [
@@ -7109,7 +7147,7 @@
     }
    },
    "sourceDataDate": "2026-12-11",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-14T03:30:00.000Z",
    "r6Events": [
     {
@@ -7142,6 +7180,14 @@
      "existingPredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
      "candidatePredictionsSha256": "58f5d055f94f5fb266a8a4e1a78a349db23ac925b7a1938d0c0c7f2ef4a8bb7f",
      "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (3 session(s); stored history from 2025-09-18, now from 2025-09-23): 113 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 92b49c801699cd10345731ed774b00f7efb1535ecd541d0a7f6ad7c1afe423a5). Nothing written."
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "existing",
+     "reasonCode": "retention-window-only",
+     "existingPredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
+     "candidatePredictionsSha256": "aa7199830402d04bc279637789d574f2cbdf1cc244b480d525ce6ac285c0416d",
+     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (4 session(s); stored history from 2025-09-18, now from 2025-09-24): 113 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 92b49c801699cd10345731ed774b00f7efb1535ecd541d0a7f6ad7c1afe423a5). Nothing written."
     }
    ]
   },
@@ -7218,10 +7264,10 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "bbccf14addb4f4a166a33ff1ef27318006ceb988c63d67bc392901bf69fb7911",
-    "candidatePredictionsSha256": "aa9b8334bd92e8d424674cc79c5c02ab73c4ba76ba91f94244d70a90f66b6b1b",
-    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (1 session(s); stored history from 2025-09-22, now from 2025-09-23): 109 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest f14b9ade2596e0d4ca7fb8c7de3dd8982a73ebd3d80b49eb13b35d977fa8b025). Nothing written.",
+    "candidatePredictionsSha256": "dce5456c1c31cb745878af3dbfa7c957d26b584518ab17b9b6a4c8ead566df78",
+    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (2 session(s); stored history from 2025-09-22, now from 2025-09-24): 109 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest f14b9ade2596e0d4ca7fb8c7de3dd8982a73ebd3d80b49eb13b35d977fa8b025). Nothing written.",
     "reasonCode": "retention-window-only",
     "universe": {
      "stored": [
@@ -7500,7 +7546,7 @@
     }
    },
    "sourceDataDate": "2026-12-14",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-15T03:30:00.000Z",
    "r6Events": [
     {
@@ -7517,6 +7563,14 @@
      "existingPredictionsSha256": "bbccf14addb4f4a166a33ff1ef27318006ceb988c63d67bc392901bf69fb7911",
      "candidatePredictionsSha256": "aa9b8334bd92e8d424674cc79c5c02ab73c4ba76ba91f94244d70a90f66b6b1b",
      "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (1 session(s); stored history from 2025-09-22, now from 2025-09-23): 109 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest f14b9ade2596e0d4ca7fb8c7de3dd8982a73ebd3d80b49eb13b35d977fa8b025). Nothing written."
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "existing",
+     "reasonCode": "retention-window-only",
+     "existingPredictionsSha256": "bbccf14addb4f4a166a33ff1ef27318006ceb988c63d67bc392901bf69fb7911",
+     "candidatePredictionsSha256": "dce5456c1c31cb745878af3dbfa7c957d26b584518ab17b9b6a4c8ead566df78",
+     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (2 session(s); stored history from 2025-09-22, now from 2025-09-24): 109 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest f14b9ade2596e0d4ca7fb8c7de3dd8982a73ebd3d80b49eb13b35d977fa8b025). Nothing written."
     }
    ]
   },
@@ -7592,9 +7646,9 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "b4ed93034d8de8895d8b3cbb3d519963a8dc542c8d2b8d9913032c3dbf44badd",
-    "candidatePredictionsSha256": "ceab752c637c8a4875225d64b0a3f807a4ffc08dbc7349afe445d88a0f251b2a",
+    "candidatePredictionsSha256": "d8952b0b9bf5ed40af07b9cc737b9a23fd05e78ffe94c7c89dc76157e53a7da2",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
     "universe": {
      "stored": [
@@ -7874,7 +7928,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-15",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-16T03:30:00.000Z",
    "r6Events": [
     {
@@ -7889,6 +7943,13 @@
      "status": "anomaly",
      "existingPredictionsSha256": "b4ed93034d8de8895d8b3cbb3d519963a8dc542c8d2b8d9913032c3dbf44badd",
      "candidatePredictionsSha256": "ceab752c637c8a4875225d64b0a3f807a4ffc08dbc7349afe445d88a0f251b2a",
+     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "anomaly",
+     "existingPredictionsSha256": "b4ed93034d8de8895d8b3cbb3d519963a8dc542c8d2b8d9913032c3dbf44badd",
+     "candidatePredictionsSha256": "d8952b0b9bf5ed40af07b9cc737b9a23fd05e78ffe94c7c89dc76157e53a7da2",
      "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)"
     }
    ]
@@ -7963,10 +8024,11 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-17T08:39:50.180Z",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
     "existingPredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
-    "candidatePredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
-    "detail": "Existing record has an identical prediction digest; nothing written.",
+    "candidatePredictionsSha256": "1088f05796fb13aa8fe1bca0cf60a92125f29f768dc1d3ed1771716d43afaa3f",
+    "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (1 session(s); stored history from 2025-09-23, now from 2025-09-24): 104 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 382c977ce5a4d2536c69ffa1406689cbee524d0d58bfa2a7f9845916019a1683). Nothing written.",
+    "reasonCode": "retention-window-only",
     "universe": {
      "stored": [
       {
@@ -8244,7 +8306,7 @@
     }
    },
    "sourceDataDate": "2026-12-16",
-   "updatedAt": "2026-12-17T08:39:51.393Z",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
    "earliestCutoffUtc": "2026-12-17T03:30:00.000Z",
    "r6Events": [
     {
@@ -8253,8 +8315,95 @@
      "existingPredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
      "candidatePredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
      "detail": "Existing record has an identical prediction digest; nothing written."
+    },
+    {
+     "at": "2026-12-17T19:10:29.641Z",
+     "status": "existing",
+     "reasonCode": "retention-window-only",
+     "existingPredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
+     "candidatePredictionsSha256": "1088f05796fb13aa8fe1bca0cf60a92125f29f768dc1d3ed1771716d43afaa3f",
+     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (1 session(s); stored history from 2025-09-23, now from 2025-09-24): 104 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 382c977ce5a4d2536c69ffa1406689cbee524d0d58bfa2a7f9845916019a1683). Nothing written."
     }
    ]
+  },
+  "2026-12-17": {
+   "status": "recorded",
+   "reasons": [],
+   "generatedAt": "2026-12-17T19:10:29.641Z",
+   "publicationClass": "pending",
+   "cutoffUtc": null,
+   "readiness": [
+    {
+     "id": "R1",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R2",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R3",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R4",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R5",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R7",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R9",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R8",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R11",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R10",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R6",
+     "status": "pass",
+     "disposition": "ok"
+    },
+    {
+     "id": "R6",
+     "status": "pass",
+     "disposition": "ok"
+    }
+   ],
+   "r6": {
+    "status": "pass",
+    "checkedAt": "2026-12-17T19:10:29.641Z",
+    "existingPredictionsSha256": null,
+    "candidatePredictionsSha256": "488bc39c74f11452bbc50d5544f7919fbd35521ac60de6edb5e63c15a88038c1",
+    "detail": "No existing record for this date and rule version."
+   },
+   "sourceDataDate": "2026-12-17",
+   "updatedAt": "2026-12-17T19:10:30.501Z",
+   "earliestCutoffUtc": "2026-12-18T03:30:00.000Z"
   }
  },
  "calendar": {
@@ -8608,9 +8757,15 @@
   "2026-12-11": "trading",
   "2026-12-14": "trading",
   "2026-12-15": "trading",
-  "2026-12-16": "trading"
+  "2026-12-16": "trading",
+  "2026-12-17": "trading"
  },
  "runs": [
+  {
+   "startedAt": "2026-12-17T19:10:23.692Z",
+   "slot": "30 14 * * 1-5",
+   "status": "anomaly"
+  },
   {
    "startedAt": "2026-12-17T08:39:41.913Z",
    "slot": "30 2 * * 2-6",
@@ -8705,17 +8860,12 @@
    "startedAt": "2026-12-12T07:56:40.266Z",
    "slot": "0 16 * * 1-5",
    "status": "anomaly"
-  },
-  {
-   "startedAt": "2026-12-12T07:08:54.796Z",
-   "slot": "30 14 * * 1-5",
-   "status": "anomaly"
   }
  ],
  "metrics": {
-  "dailyFileBytes": 546417,
-  "ledgerBytes": 11250311,
-  "publicDataBytes": 38728836,
-  "captureSeconds": 8.269
+  "dailyFileBytes": 529780,
+  "ledgerBytes": 11780091,
+  "publicDataBytes": 39233119,
+  "captureSeconds": 5.95
  }
 }
