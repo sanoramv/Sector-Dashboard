@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "archives": {
   "index": {
+   "2026-12-21": {
+    "status": "ok",
+    "checkedAt": "2026-12-21T22:09:22.271Z",
+    "attempts": 1,
+    "detail": "20 tracked series",
+    "symbolSetHash": "458eb5100be8543a"
+   },
    "2026-12-18": {
     "status": "ok",
     "checkedAt": "2026-12-18T19:06:48.814Z",
@@ -2203,23 +2210,16 @@
     "attempts": 1,
     "detail": "19 tracked series",
     "symbolSetHash": "458eb5100be8543a"
-   },
-   "2025-09-26": {
-    "status": "ok",
-    "checkedAt": "2026-10-27T19:05:21.097Z",
-    "attempts": 1,
-    "detail": "19 tracked series",
-    "symbolSetHash": "458eb5100be8543a"
-   },
-   "2025-09-25": {
-    "status": "ok",
-    "checkedAt": "2026-10-27T19:05:21.474Z",
-    "attempts": 1,
-    "detail": "19 tracked series",
-    "symbolSetHash": "458eb5100be8543a"
    }
   },
   "stocks": {
+   "2026-12-21": {
+    "status": "ok",
+    "checkedAt": "2026-12-21T22:09:23.160Z",
+    "attempts": 1,
+    "symbolSetHash": "b2128cbc3b6b045d",
+    "detail": "753 tracked symbols"
+   },
    "2026-12-18": {
     "status": "ok",
     "checkedAt": "2026-12-18T19:06:49.935Z",
@@ -4438,20 +4438,6 @@
     "attempts": 1,
     "symbolSetHash": "b2128cbc3b6b045d",
     "detail": "703 tracked symbols"
-   },
-   "2025-09-26": {
-    "status": "ok",
-    "checkedAt": "2026-10-27T18:39:28.551Z",
-    "attempts": 1,
-    "symbolSetHash": "b2128cbc3b6b045d",
-    "detail": "702 tracked symbols"
-   },
-   "2025-09-25": {
-    "status": "ok",
-    "checkedAt": "2026-10-27T18:39:28.944Z",
-    "attempts": 1,
-    "symbolSetHash": "b2128cbc3b6b045d",
-    "detail": "702 tracked symbols"
    }
   }
  }
