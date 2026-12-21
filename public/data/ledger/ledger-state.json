@@ -1,13 +1,13 @@
 {
  "kind": "momentum-ledger.state",
  "schemaVersion": 1,
- "updatedAt": "2026-12-21T22:09:30.863Z",
- "lastAttemptAt": "2026-12-21T22:09:25.240Z",
+ "updatedAt": "2026-12-21T22:47:33.181Z",
+ "lastAttemptAt": "2026-12-21T22:47:26.641Z",
  "lastSuccessfulCaptureAt": "2026-12-21T22:09:30.057Z",
  "lastSuccessfulSessionDate": "2026-12-21",
  "runStatus": "anomaly",
  "lastFailure": {
-  "at": "2026-12-21T22:09:30.057Z",
+  "at": "2026-12-21T22:47:32.274Z",
   "date": "2026-12-08",
   "reasons": [
    "R6: A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -18,9 +18,7 @@
    "Unresolved anomaly on 2026-11-18, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-04, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-15, 2026-12-18: the immutable record was left untouched; see dates.<date>.r6Events in ledger-state.json"
   ]
  },
- "recoveryRequired": [
-  "2026-12-21"
- ],
+ "recoveryRequired": [],
  "ruleVersion": "mv1-8ecef864",
  "enabledVersion": "mv1-8ecef864",
  "enabledFrom": "2026-11-18",
@@ -385,7 +383,7 @@
     }
    },
    "sourceDataDate": "2026-11-18",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-19T03:30:00.000Z",
    "r6Events": [
     {
@@ -812,7 +810,7 @@
     }
    },
    "sourceDataDate": "2026-11-19",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-20T03:30:00.000Z",
    "r6Events": [
     {
@@ -1232,7 +1230,7 @@
     }
    },
    "sourceDataDate": "2026-11-20",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-23T03:30:00.000Z",
    "r6Events": [
     {
@@ -1660,7 +1658,7 @@
     }
    },
    "sourceDataDate": "2026-11-23",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-24T03:30:00.000Z",
    "r6Events": [
     {
@@ -2088,7 +2086,7 @@
     }
    },
    "sourceDataDate": "2026-11-25",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-26T03:30:00.000Z",
    "r6Events": [
     {
@@ -2508,7 +2506,7 @@
     }
    },
    "sourceDataDate": "2026-11-26",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-27T03:30:00.000Z",
    "r6Events": [
     {
@@ -2928,7 +2926,7 @@
     }
    },
    "sourceDataDate": "2026-11-27",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-11-30T03:30:00.000Z",
    "r6Events": [
     {
@@ -3352,7 +3350,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-11-30",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-01T03:30:00.000Z",
    "r6Events": [
     {
@@ -3778,7 +3776,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-01",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-02T03:30:00.000Z",
    "r6Events": [
     {
@@ -4211,7 +4209,7 @@
     "firstAnomalyAt": "2026-12-09T15:09:42.517Z"
    },
    "sourceDataDate": "2026-12-02",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-03T03:30:00.000Z",
    "r6Events": [
     {
@@ -4634,7 +4632,7 @@
     }
    },
    "sourceDataDate": "2026-12-03",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-04T03:30:00.000Z",
    "r6Events": [
     {
@@ -5064,7 +5062,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-04",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-07T03:30:00.000Z",
    "r6Events": [
     {
@@ -5493,7 +5491,7 @@
     }
    },
    "sourceDataDate": "2026-12-07",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-08T03:30:00.000Z",
    "r6Events": [
     {
@@ -5641,7 +5639,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "0a0f152fcfcec3556296b72d9a734d201fc839b3bb665cbdd731937b871712f9",
     "candidatePredictionsSha256": "9c6232492481b7258f19d5553392eb3b04ff19f96bd88071f1efc59a175d3f6b",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -5923,7 +5921,7 @@
     "firstAnomalyAt": "2026-12-15T11:34:50.508Z"
    },
    "sourceDataDate": "2026-12-08",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-09T03:30:00.000Z",
    "r6Events": [
     {
@@ -6074,7 +6072,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "003804acb36d319cb551086de0b608e9ff3e0588acda06548d6322bef564c60e",
     "candidatePredictionsSha256": "64dbf86a29cb5ad7150976608dbd91ab4ae3be7f0ec5c0a01f24c6c39aa16007",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -6356,7 +6354,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-09",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-10T03:30:00.000Z",
    "r6Events": [
     {
@@ -6500,7 +6498,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "9365322077b84cbc8ec96a2551372e1fc630d7b8fde5efc439833f9204f764ae",
     "candidatePredictionsSha256": "6eb869035153f2c59fc5ba8d81d63fe6e6c79546ebbfd45a52e6b3dd9ec2e255",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: ADANIPOWER: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -6782,7 +6780,7 @@
     "firstAnomalyAt": "2026-12-15T11:34:50.508Z"
    },
    "sourceDataDate": "2026-12-10",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-11T03:30:00.000Z",
    "r6Events": [
     {
@@ -6915,7 +6913,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "23ca736412a4a9183e970fc63625922e28f7878d4d62b8eda14989fd4a2fcbbd",
     "candidatePredictionsSha256": "f0d05528ca87169f819a7ec598f10c1750e118b1fffa5d6c9f2a797aa7bcdf49",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (7 session(s); stored history from 2025-09-18, now from 2025-09-29): 113 of 121 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 92b49c801699cd10345731ed774b00f7efb1535ecd541d0a7f6ad7c1afe423a5). Nothing written.",
@@ -7197,7 +7195,7 @@
     }
    },
    "sourceDataDate": "2026-12-11",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-14T03:30:00.000Z",
    "r6Events": [
     {
@@ -7330,7 +7328,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "bbccf14addb4f4a166a33ff1ef27318006ceb988c63d67bc392901bf69fb7911",
     "candidatePredictionsSha256": "bdce172986ef057b97e82adef07ec5751b9cc8f7390b6ef8c069203df00a3506",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (5 session(s); stored history from 2025-09-22, now from 2025-09-29): 109 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest f14b9ade2596e0d4ca7fb8c7de3dd8982a73ebd3d80b49eb13b35d977fa8b025). Nothing written.",
@@ -7612,7 +7610,7 @@
     }
    },
    "sourceDataDate": "2026-12-14",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-15T03:30:00.000Z",
    "r6Events": [
     {
@@ -7728,7 +7726,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "b4ed93034d8de8895d8b3cbb3d519963a8dc542c8d2b8d9913032c3dbf44badd",
     "candidatePredictionsSha256": "d5a8881ca6d8ede2c070005f7e6869cd5188286d7fa278f3583acabaf5397650",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: TIMETECHNO: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -8010,7 +8008,7 @@
     "firstAnomalyAt": "2026-12-16T13:37:24.893Z"
    },
    "sourceDataDate": "2026-12-15",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-16T03:30:00.000Z",
    "r6Events": [
     {
@@ -8120,7 +8118,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "db98219c2f09021a8d03e11abae9e1e8f5afecd849fa666896cca75c53cb38c8",
     "candidatePredictionsSha256": "01d2d83b6519fa98193c7e967ed569ce7fed1c2d4b2d6f7bfc949d2a7db0adf9",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (4 session(s); stored history from 2025-09-23, now from 2025-09-29): 104 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 382c977ce5a4d2536c69ffa1406689cbee524d0d58bfa2a7f9845916019a1683). Nothing written.",
@@ -8402,7 +8400,7 @@
     }
    },
    "sourceDataDate": "2026-12-16",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-17T03:30:00.000Z",
    "r6Events": [
     {
@@ -8508,7 +8506,7 @@
    ],
    "r6": {
     "status": "existing",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "488bc39c74f11452bbc50d5544f7919fbd35521ac60de6edb5e63c15a88038c1",
     "candidatePredictionsSha256": "e017b55b2078c99411a1c454fd68d60ec4189d74f2b3a386359596c6f2e52acb",
     "detail": "Existing record has a different full prediction digest ONLY because retention pruned the oldest history (3 session(s); stored history from 2025-09-24, now from 2025-09-29): 100 of 123 prediction(s) differ only in quality.barsUsed / quality.usableFrom, which are explained by that pruning; every other field is identical (retention-normalised digest 0840f6329e221b887d629fde7ce739bfb3328e0dee705f3bfbad2af3df147f93). Nothing written.",
@@ -8790,7 +8788,7 @@
     }
    },
    "sourceDataDate": "2026-12-17",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-18T03:30:00.000Z",
    "r6Events": [
     {
@@ -8890,7 +8888,7 @@
    ],
    "r6": {
     "status": "anomaly",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
     "existingPredictionsSha256": "4f85ae9e01e46692c1b992528a24809c413f533aae52377ea4b8c137ea3fe84e",
     "candidatePredictionsSha256": "11a011d48c520a6e6a639293716fbadccdf11772b6a4fe0c8ceab24ff90436e0",
     "detail": "A fresh evaluation produces DIFFERENT predictions from the existing record while the constituent lists are unchanged. The record is immutable and was left untouched. (Retention-window exception not applicable: NAZARA: a field other than quality.barsUsed / quality.usableFrom differs.)",
@@ -9172,7 +9170,7 @@
     "firstAnomalyAt": "2026-12-21T22:09:30.057Z"
    },
    "sourceDataDate": "2026-12-18",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
+   "updatedAt": "2026-12-21T22:47:33.181Z",
    "earliestCutoffUtc": "2026-12-21T03:30:00.000Z",
    "r6Events": [
     {
@@ -9195,7 +9193,7 @@
    "status": "recorded",
    "reasons": [],
    "generatedAt": "2026-12-21T22:09:30.057Z",
-   "publicationClass": "pending",
+   "publicationClass": "live",
    "cutoffUtc": null,
    "readiness": [
     {
@@ -9260,15 +9258,299 @@
     }
    ],
    "r6": {
-    "status": "pass",
-    "checkedAt": "2026-12-21T22:09:30.057Z",
-    "existingPredictionsSha256": null,
+    "status": "existing",
+    "checkedAt": "2026-12-21T22:47:32.274Z",
+    "existingPredictionsSha256": "59b82fcb4b91dc3a428a035a464040b35eb334c9399b858674d0b3a36684a538",
     "candidatePredictionsSha256": "59b82fcb4b91dc3a428a035a464040b35eb334c9399b858674d0b3a36684a538",
-    "detail": "No existing record for this date and rule version."
+    "detail": "Existing record has an identical prediction digest; nothing written.",
+    "universe": {
+     "stored": [
+      {
+       "slug": "auto",
+       "count": 15,
+       "sha256": "f051c2b43280c4b5783d9946f099ca6252a5e6ddc06d7bf96a5901063a0f4b96",
+       "symbolsSha256": "1eb589221403f591087746922a26c159ff8fb9018c8014728f76d8278a3598e4",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "bank",
+       "count": 14,
+       "sha256": "e41f54bd4d89e9c24ec2acef409b6f2244d66edcc262af2323b42bb402f9d884",
+       "symbolsSha256": "6096484ddd75c6776a2cd019ecada3cadb91028456a47ce69af6bd00dc9a29d9",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "chemicals",
+       "count": 20,
+       "sha256": "6409e8076dd4b71f5e1c5db7b87fbac9d81b90ee55d504ad09eb5c86cab1325d",
+       "symbolsSha256": "8a16fadd5d2a08ac6bec0b33116e5b1a132a2233e91fb01bbc8b7c70b61fe69b",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "consumer-durables",
+       "count": 14,
+       "sha256": "f62ff63dab1481622c279f59e0572e594ebb380736c85625960019eb4ef2cc42",
+       "symbolsSha256": "23c64da02ce6224c34136b67ccc1dcbec3d1b3ceee8c5b55252107690951c32d",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "financial-services",
+       "count": 20,
+       "sha256": "4593cce2f2f90650ea92c299a768822dffd8cfc0c952e889dbee8c3c50e4f2e3",
+       "symbolsSha256": "ab8bb5461a254a998b18d491f7cb002d357fe49c812d0e23c347e17f755120f6",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "fmcg",
+       "count": 15,
+       "sha256": "0a822feeb7e7af8db3cd78688604eb433ffaf7dd1b971f93abd59b6129f08c30",
+       "symbolsSha256": "9e77d445f32e0912367a8673a21d34e5aecd11f34dbabea78d62ed58c0ba11e3",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "healthcare",
+       "count": 20,
+       "sha256": "e94a448539be7e2b757850d3ab3bc5a5947a4f104624c5ae15171c07cb66e32c",
+       "symbolsSha256": "a07881b70e2258d1024adb97bdc5ba24feb024c016df4a0e6a057919f5320c20",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "it",
+       "count": 10,
+       "sha256": "b57c9c03c0d4c9e735d1c1027bbdb73f9ccd06e81c199b2076c69a686f4c5c58",
+       "symbolsSha256": "bb1b8de8a89e1e8e796c123da69a4253ead07f76944c0c62b4cca6c83f888d7c",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "media",
+       "count": 10,
+       "sha256": "868ce1de9bf23d1cbb94f4422bd02efa2b4f754d0b443d276abac04748f2a5a5",
+       "symbolsSha256": "7c534a5157248866d26717ca4b624ab9df92bf437bbf1bd0cb5fbf2340443a0e",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "metal",
+       "count": 15,
+       "sha256": "7f0ea736e1687f43f677f28fe9c3225656c5f514a4b01874ab1900e4a70c65af",
+       "symbolsSha256": "cb7a509cad34875ccf261b899fa1d9785f5a6503996dc7abeef63ae01fe12583",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "microcap250",
+       "count": 254,
+       "sha256": "4cdb81bce2f26087e32ee6f874e0acd097e2f501a80b8f9b0987797d4fdecb16",
+       "symbolsSha256": "a67e2b7579e649faa34f9eb0ba90c80daf497f6996aee3671e40cf4013a30471",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "midcap150",
+       "count": 150,
+       "sha256": "c3edfa49259824c2f243e042c613834d4494bd9f5679b53c91e8b627a85e1808",
+       "symbolsSha256": "3baf9d65ba2de5a40761801e42fe3f6942a52928117014346ef411383a196d29",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "nifty500",
+       "count": 501,
+       "sha256": "97d7a102bad70cf701e0904779305c797d5bd2475253f1c721d12002a22c9a2f",
+       "symbolsSha256": "03c1ee5b6f8daead6adeba3ae88f8abd32d6635b4e90620bbcc164f91f79ae3a",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "oil-gas",
+       "count": 15,
+       "sha256": "da35c247b4f4fc0748e617de6ff0a34aa5c9355b419d3a29c84732a7887f68dd",
+       "symbolsSha256": "4cfc554fdf2699c8e31b55bd8b2cb92f87a70d94b7f28a8d09b7a7a741944beb",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "pharma",
+       "count": 20,
+       "sha256": "e05a2e5aa880ee8cd84469ff173ffdbf8231615a9272ae3ee269331a2772b5ab",
+       "symbolsSha256": "0cf9ab0810859f482dde93ca8eff1d7904df701d4286ba6755bf2baa05a8c729",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "private-bank",
+       "count": 10,
+       "sha256": "6400d1f2f26bce03781e8864e8a313556c19061b426446b2861b93118bbc2e61",
+       "symbolsSha256": "8ba35cd88e136ece0a06dd98d16b91c7c1462b1960c89821262a137480f0bfc0",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "psu-bank",
+       "count": 12,
+       "sha256": "1752cffad39ecba5fdc1779d201181cb3fdff716ad15f5b541cca802d74d4dd6",
+       "symbolsSha256": "07e04c031bc4ab7779d370349a58dd22297e77467eceec95d36c51c69ec270a0",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "realty",
+       "count": 10,
+       "sha256": "44c893747314755dae5fef52b049b9cf2862ba6f423890e782775c120fad3727",
+       "symbolsSha256": "34d186a127a004b04cf31d9e78bb896d73237ed22d252584cbb50f6fe6012dc4",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "smallcap250",
+       "count": 251,
+       "sha256": "f5be6c4ff93fdadfc674fc8dcff1b05022b78530ea99389551c7041667e571e0",
+       "symbolsSha256": "ba938ae9a54254e4bb623eb01e18099940d627649aa97e76cfb810d89ac4cd8d",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      }
+     ],
+     "current": [
+      {
+       "slug": "auto",
+       "count": 15,
+       "sha256": "f051c2b43280c4b5783d9946f099ca6252a5e6ddc06d7bf96a5901063a0f4b96",
+       "symbolsSha256": "1eb589221403f591087746922a26c159ff8fb9018c8014728f76d8278a3598e4",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "bank",
+       "count": 14,
+       "sha256": "e41f54bd4d89e9c24ec2acef409b6f2244d66edcc262af2323b42bb402f9d884",
+       "symbolsSha256": "6096484ddd75c6776a2cd019ecada3cadb91028456a47ce69af6bd00dc9a29d9",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "chemicals",
+       "count": 20,
+       "sha256": "6409e8076dd4b71f5e1c5db7b87fbac9d81b90ee55d504ad09eb5c86cab1325d",
+       "symbolsSha256": "8a16fadd5d2a08ac6bec0b33116e5b1a132a2233e91fb01bbc8b7c70b61fe69b",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "consumer-durables",
+       "count": 14,
+       "sha256": "f62ff63dab1481622c279f59e0572e594ebb380736c85625960019eb4ef2cc42",
+       "symbolsSha256": "23c64da02ce6224c34136b67ccc1dcbec3d1b3ceee8c5b55252107690951c32d",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "financial-services",
+       "count": 20,
+       "sha256": "4593cce2f2f90650ea92c299a768822dffd8cfc0c952e889dbee8c3c50e4f2e3",
+       "symbolsSha256": "ab8bb5461a254a998b18d491f7cb002d357fe49c812d0e23c347e17f755120f6",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "fmcg",
+       "count": 15,
+       "sha256": "0a822feeb7e7af8db3cd78688604eb433ffaf7dd1b971f93abd59b6129f08c30",
+       "symbolsSha256": "9e77d445f32e0912367a8673a21d34e5aecd11f34dbabea78d62ed58c0ba11e3",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "healthcare",
+       "count": 20,
+       "sha256": "e94a448539be7e2b757850d3ab3bc5a5947a4f104624c5ae15171c07cb66e32c",
+       "symbolsSha256": "a07881b70e2258d1024adb97bdc5ba24feb024c016df4a0e6a057919f5320c20",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "it",
+       "count": 10,
+       "sha256": "b57c9c03c0d4c9e735d1c1027bbdb73f9ccd06e81c199b2076c69a686f4c5c58",
+       "symbolsSha256": "bb1b8de8a89e1e8e796c123da69a4253ead07f76944c0c62b4cca6c83f888d7c",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "media",
+       "count": 10,
+       "sha256": "868ce1de9bf23d1cbb94f4422bd02efa2b4f754d0b443d276abac04748f2a5a5",
+       "symbolsSha256": "7c534a5157248866d26717ca4b624ab9df92bf437bbf1bd0cb5fbf2340443a0e",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "metal",
+       "count": 15,
+       "sha256": "7f0ea736e1687f43f677f28fe9c3225656c5f514a4b01874ab1900e4a70c65af",
+       "symbolsSha256": "cb7a509cad34875ccf261b899fa1d9785f5a6503996dc7abeef63ae01fe12583",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "microcap250",
+       "count": 254,
+       "sha256": "4cdb81bce2f26087e32ee6f874e0acd097e2f501a80b8f9b0987797d4fdecb16",
+       "symbolsSha256": "a67e2b7579e649faa34f9eb0ba90c80daf497f6996aee3671e40cf4013a30471",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "midcap150",
+       "count": 150,
+       "sha256": "c3edfa49259824c2f243e042c613834d4494bd9f5679b53c91e8b627a85e1808",
+       "symbolsSha256": "3baf9d65ba2de5a40761801e42fe3f6942a52928117014346ef411383a196d29",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "nifty500",
+       "count": 501,
+       "sha256": "97d7a102bad70cf701e0904779305c797d5bd2475253f1c721d12002a22c9a2f",
+       "symbolsSha256": "03c1ee5b6f8daead6adeba3ae88f8abd32d6635b4e90620bbcc164f91f79ae3a",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "oil-gas",
+       "count": 15,
+       "sha256": "da35c247b4f4fc0748e617de6ff0a34aa5c9355b419d3a29c84732a7887f68dd",
+       "symbolsSha256": "4cfc554fdf2699c8e31b55bd8b2cb92f87a70d94b7f28a8d09b7a7a741944beb",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "pharma",
+       "count": 20,
+       "sha256": "e05a2e5aa880ee8cd84469ff173ffdbf8231615a9272ae3ee269331a2772b5ab",
+       "symbolsSha256": "0cf9ab0810859f482dde93ca8eff1d7904df701d4286ba6755bf2baa05a8c729",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "private-bank",
+       "count": 10,
+       "sha256": "6400d1f2f26bce03781e8864e8a313556c19061b426446b2861b93118bbc2e61",
+       "symbolsSha256": "8ba35cd88e136ece0a06dd98d16b91c7c1462b1960c89821262a137480f0bfc0",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "psu-bank",
+       "count": 12,
+       "sha256": "1752cffad39ecba5fdc1779d201181cb3fdff716ad15f5b541cca802d74d4dd6",
+       "symbolsSha256": "07e04c031bc4ab7779d370349a58dd22297e77467eceec95d36c51c69ec270a0",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "realty",
+       "count": 10,
+       "sha256": "44c893747314755dae5fef52b049b9cf2862ba6f423890e782775c120fad3727",
+       "symbolsSha256": "34d186a127a004b04cf31d9e78bb896d73237ed22d252584cbb50f6fe6012dc4",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      },
+      {
+       "slug": "smallcap250",
+       "count": 251,
+       "sha256": "f5be6c4ff93fdadfc674fc8dcff1b05022b78530ea99389551c7041667e571e0",
+       "symbolsSha256": "ba938ae9a54254e4bb623eb01e18099940d627649aa97e76cfb810d89ac4cd8d",
+       "fetchedAt": "2026-10-09T20:10:35.187Z"
+      }
+     ],
+     "changedLists": [],
+     "symbolSetChangedLists": [],
+     "fetchedAtChanged": false
+    }
    },
    "sourceDataDate": "2026-12-21",
-   "updatedAt": "2026-12-21T22:09:30.863Z",
-   "earliestCutoffUtc": "2026-12-22T03:30:00.000Z"
+   "updatedAt": "2026-12-21T22:47:33.181Z",
+   "earliestCutoffUtc": "2026-12-22T03:30:00.000Z",
+   "r6Events": [
+    {
+     "at": "2026-12-21T22:47:32.274Z",
+     "status": "existing",
+     "existingPredictionsSha256": "59b82fcb4b91dc3a428a035a464040b35eb334c9399b858674d0b3a36684a538",
+     "candidatePredictionsSha256": "59b82fcb4b91dc3a428a035a464040b35eb334c9399b858674d0b3a36684a538",
+     "detail": "Existing record has an identical prediction digest; nothing written."
+    }
+   ]
   }
  },
  "calendar": {
@@ -9629,6 +9911,11 @@
  },
  "runs": [
   {
+   "startedAt": "2026-12-21T22:47:26.641Z",
+   "slot": "0 16 * * 1-5",
+   "status": "anomaly"
+  },
+  {
    "startedAt": "2026-12-21T22:09:25.240Z",
    "slot": "30 14 * * 1-5",
    "status": "anomaly"
@@ -9722,17 +10009,12 @@
    "startedAt": "2026-12-16T08:07:18.163Z",
    "slot": "30 17 * * 1-5",
    "status": "anomaly"
-  },
-  {
-   "startedAt": "2026-12-16T07:33:42.255Z",
-   "slot": "0 16 * * 1-5",
-   "status": "anomaly"
   }
  ],
  "metrics": {
   "dailyFileBytes": 525167,
-  "ledgerBytes": 12884247,
-  "publicDataBytes": 40227649,
-  "captureSeconds": 4.818
+  "ledgerBytes": 12892765,
+  "publicDataBytes": 40294929,
+  "captureSeconds": 5.635
  }
 }
