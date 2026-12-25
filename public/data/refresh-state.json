@@ -4,7 +4,7 @@
   "index": {
    "2026-12-25": {
     "status": "missing",
-    "checkedAt": "2026-12-25T19:58:24.290Z",
+    "checkedAt": "2026-12-25T20:59:18.180Z",
     "attempts": 1
    },
    "2026-12-24": {
@@ -2220,7 +2220,7 @@
   "stocks": {
    "2026-12-25": {
     "status": "earlier-session",
-    "checkedAt": "2026-12-25T19:58:25.176Z",
+    "checkedAt": "2026-12-25T20:59:18.888Z",
     "attempts": 1,
     "detail": "file is for 2026-12-24"
    },
