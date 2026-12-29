@@ -11,7 +11,7 @@
    },
    "2026-12-25": {
     "status": "missing",
-    "checkedAt": "2026-12-29T00:20:46.289Z",
+    "checkedAt": "2026-12-29T01:12:02.586Z",
     "attempts": 1
    },
    "2026-12-24": {
@@ -2222,7 +2222,7 @@
    },
    "2026-12-25": {
     "status": "earlier-session",
-    "checkedAt": "2026-12-29T00:20:47.376Z",
+    "checkedAt": "2026-12-29T01:12:03.191Z",
     "attempts": 1,
     "detail": "file is for 2026-12-24"
    },
