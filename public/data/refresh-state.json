@@ -2,6 +2,13 @@
  "schemaVersion": 1,
  "archives": {
   "index": {
+   "2026-12-29": {
+    "status": "ok",
+    "checkedAt": "2026-12-29T21:24:52.237Z",
+    "attempts": 1,
+    "detail": "20 tracked series",
+    "symbolSetHash": "458eb5100be8543a"
+   },
    "2026-12-28": {
     "status": "ok",
     "checkedAt": "2026-12-28T23:54:11.926Z",
@@ -11,7 +18,7 @@
    },
    "2026-12-25": {
     "status": "missing",
-    "checkedAt": "2026-12-29T09:47:13.176Z",
+    "checkedAt": "2026-12-29T21:24:52.413Z",
     "attempts": 1
    },
    "2026-12-24": {
@@ -2213,6 +2220,13 @@
    }
   },
   "stocks": {
+   "2026-12-29": {
+    "status": "ok",
+    "checkedAt": "2026-12-29T21:24:53.565Z",
+    "attempts": 1,
+    "symbolSetHash": "b2128cbc3b6b045d",
+    "detail": "753 tracked symbols"
+   },
    "2026-12-28": {
     "status": "ok",
     "checkedAt": "2026-12-28T23:54:13.173Z",
@@ -2222,7 +2236,7 @@
    },
    "2026-12-25": {
     "status": "earlier-session",
-    "checkedAt": "2026-12-29T09:47:14.501Z",
+    "checkedAt": "2026-12-29T21:24:53.980Z",
     "attempts": 1,
     "detail": "file is for 2026-12-24"
    },
