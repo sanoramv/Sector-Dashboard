@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T21:24:31.540Z",
+  "generatedAt": "2027-01-01T21:53:16.474Z",
   "latestMarketDate": "2027-01-01",
   "source": {
     "name": "NSE (National Stock Exchange of India) - official archives, fetched by a scheduled pipeline",
@@ -35,8 +35,8 @@
   ],
   "refresh": {
     "outcome": "complete",
-    "evaluatedAt": "2027-01-01T21:24:31.513Z",
-    "lastCompleteRefreshAt": "2027-01-01T21:24:31.513Z",
+    "evaluatedAt": "2027-01-01T21:53:16.440Z",
+    "lastCompleteRefreshAt": "2027-01-01T21:53:16.440Z",
     "latestDueDate": "2027-01-01",
     "tradingDaysBehind": 0,
     "reasons": []
@@ -48,7 +48,7 @@
     },
     "announcements": {
       "lastSuccessfulReadAt": "2027-01-01T09:57:23.129Z",
-      "lastAttemptAt": "2027-01-01T21:24:23.616Z",
+      "lastAttemptAt": "2027-01-01T21:53:08.805Z",
       "lastAttemptOutcome": "failed",
       "lastAttemptDetail": "invalid-content: RSS feed has no items",
       "retainedItems": 3360,
@@ -57,12 +57,12 @@
     "ledger": {
       "status": "anomaly",
       "lastSuccessfulSessionDate": "2027-01-01",
-      "lastAttemptAt": "2027-01-01T21:24:32.310Z",
-      "recoveryRequired": 1,
+      "lastAttemptAt": "2027-01-01T21:53:17.393Z",
+      "recoveryRequired": 0,
       "capturedSessions": 20,
-      "liveReceipts": 27,
+      "liveReceipts": 28,
       "liveLateReceipts": 3,
-      "updatedAt": "2027-01-01T21:24:37.854Z"
+      "updatedAt": "2027-01-01T21:53:24.171Z"
     }
   }
 }
